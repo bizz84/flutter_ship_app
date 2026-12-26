@@ -10,13 +10,13 @@ part of 'analytics_facade.dart';
 // ignore_for_file: type=lint, type=warning
 
 @ProviderFor(analyticsFacade)
-const analyticsFacadeProvider = AnalyticsFacadeProvider._();
+final analyticsFacadeProvider = AnalyticsFacadeProvider._();
 
 final class AnalyticsFacadeProvider
     extends
         $FunctionalProvider<AnalyticsFacade, AnalyticsFacade, AnalyticsFacade>
     with $Provider<AnalyticsFacade> {
-  const AnalyticsFacadeProvider._()
+  AnalyticsFacadeProvider._()
     : super(
         from: null,
         argument: null,

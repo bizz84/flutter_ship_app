@@ -10,7 +10,7 @@ part of 'ab_test_repository.dart';
 // ignore_for_file: type=lint, type=warning
 
 @ProviderFor(abTestRepository)
-const abTestRepositoryProvider = AbTestRepositoryProvider._();
+final abTestRepositoryProvider = AbTestRepositoryProvider._();
 
 final class AbTestRepositoryProvider
     extends
@@ -20,7 +20,7 @@ final class AbTestRepositoryProvider
           ABTestRepository
         >
     with $Provider<ABTestRepository> {
-  const AbTestRepositoryProvider._()
+  AbTestRepositoryProvider._()
     : super(
         from: null,
         argument: null,

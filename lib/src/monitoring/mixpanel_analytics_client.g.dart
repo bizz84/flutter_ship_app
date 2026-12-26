@@ -10,7 +10,7 @@ part of 'mixpanel_analytics_client.dart';
 // ignore_for_file: type=lint, type=warning
 
 @ProviderFor(mixpanelAnalyticsClient)
-const mixpanelAnalyticsClientProvider = MixpanelAnalyticsClientProvider._();
+final mixpanelAnalyticsClientProvider = MixpanelAnalyticsClientProvider._();
 
 final class MixpanelAnalyticsClientProvider
     extends
@@ -22,7 +22,7 @@ final class MixpanelAnalyticsClientProvider
     with
         $FutureModifier<MixpanelAnalyticsClient>,
         $FutureProvider<MixpanelAnalyticsClient> {
-  const MixpanelAnalyticsClientProvider._()
+  MixpanelAnalyticsClientProvider._()
     : super(
         from: null,
         argument: null,

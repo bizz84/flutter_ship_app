@@ -10,12 +10,12 @@ part of 'url_launcher_provider.dart';
 // ignore_for_file: type=lint, type=warning
 
 @ProviderFor(urlLauncher)
-const urlLauncherProvider = UrlLauncherProvider._();
+final urlLauncherProvider = UrlLauncherProvider._();
 
 final class UrlLauncherProvider
     extends $FunctionalProvider<UrlLauncher, UrlLauncher, UrlLauncher>
     with $Provider<UrlLauncher> {
-  const UrlLauncherProvider._()
+  UrlLauncherProvider._()
     : super(
         from: null,
         argument: null,

@@ -10,12 +10,12 @@ part of 'collect_usage_statistics_store.dart';
 // ignore_for_file: type=lint, type=warning
 
 @ProviderFor(CollectUsageStatisticsStore)
-const collectUsageStatisticsStoreProvider =
+final collectUsageStatisticsStoreProvider =
     CollectUsageStatisticsStoreProvider._();
 
 final class CollectUsageStatisticsStoreProvider
     extends $NotifierProvider<CollectUsageStatisticsStore, bool> {
-  const CollectUsageStatisticsStoreProvider._()
+  CollectUsageStatisticsStoreProvider._()
     : super(
         from: null,
         argument: null,
@@ -49,8 +49,7 @@ abstract class _$CollectUsageStatisticsStore extends $Notifier<bool> {
   bool build();
   @$mustCallSuper
   @override
-  void runBuild() {
-    final created = build();
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<bool, bool>;
     final element =
         ref.element
@@ -60,6 +59,6 @@ abstract class _$CollectUsageStatisticsStore extends $Notifier<bool> {
               Object?,
               Object?
             >;
-    element.handleValue(ref, created);
+    return element.handleCreate(ref, build);
   }
 }

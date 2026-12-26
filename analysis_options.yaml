@@ -3,12 +3,17 @@ include: package:flutter_lints/flutter.yaml
 formatter:
   trailing_commas: preserve
 
+plugins:
+  riverpod_lint: 3.2.0
+
 analyzer:
-  plugins:
-    - custom_lint
   exclude:
     - '**/*.g.dart'
     - '**/*.freezed.dart'
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
 
 # In addition to the default Flutter lints, the codebase follows the DCM rules below.
 # If you don't have DCM installed, feel free to ignore them.

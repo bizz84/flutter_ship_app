@@ -10,12 +10,12 @@ part of 'gist_client.dart';
 // ignore_for_file: type=lint, type=warning
 
 @ProviderFor(gistClient)
-const gistClientProvider = GistClientProvider._();
+final gistClientProvider = GistClientProvider._();
 
 final class GistClientProvider
     extends $FunctionalProvider<GistClient, GistClient, GistClient>
     with $Provider<GistClient> {
-  const GistClientProvider._()
+  GistClientProvider._()
     : super(
         from: null,
         argument: null,

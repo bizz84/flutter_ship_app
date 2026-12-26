@@ -14,7 +14,7 @@ part of 'tasks_checklist_controller.dart';
 /// More info here: https://codewithandrea.com/articles/flutter-presentation-layer/
 
 @ProviderFor(TasksChecklistController)
-const tasksChecklistControllerProvider = TasksChecklistControllerProvider._();
+final tasksChecklistControllerProvider = TasksChecklistControllerProvider._();
 
 /// Helper controller class for the TasksChecklistScreen widget.
 /// This class holds the business logic updating the task completion status
@@ -26,7 +26,7 @@ final class TasksChecklistControllerProvider
   /// This class holds the business logic updating the task completion status
   /// using the underlying AppDatabase class for data persistence.
   /// More info here: https://codewithandrea.com/articles/flutter-presentation-layer/
-  const TasksChecklistControllerProvider._()
+  TasksChecklistControllerProvider._()
     : super(
         from: null,
         argument: null,
@@ -65,8 +65,7 @@ abstract class _$TasksChecklistController extends $Notifier<void> {
   void build();
   @$mustCallSuper
   @override
-  void runBuild() {
-    build();
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<void, void>;
     final element =
         ref.element
@@ -76,6 +75,6 @@ abstract class _$TasksChecklistController extends $Notifier<void> {
               Object?,
               Object?
             >;
-    element.handleValue(ref, null);
+    return element.handleCreate(ref, build);
   }
 }
