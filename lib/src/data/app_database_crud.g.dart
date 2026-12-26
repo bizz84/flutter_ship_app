@@ -10,7 +10,7 @@ part of 'app_database_crud.dart';
 // ignore_for_file: type=lint, type=warning
 
 @ProviderFor(fetchAllEpicsAndTasks)
-const fetchAllEpicsAndTasksProvider = FetchAllEpicsAndTasksProvider._();
+final fetchAllEpicsAndTasksProvider = FetchAllEpicsAndTasksProvider._();
 
 final class FetchAllEpicsAndTasksProvider
     extends
@@ -20,7 +20,7 @@ final class FetchAllEpicsAndTasksProvider
           FutureOr<List<Epic>>
         >
     with $FutureModifier<List<Epic>>, $FutureProvider<List<Epic>> {
-  const FetchAllEpicsAndTasksProvider._()
+  FetchAllEpicsAndTasksProvider._()
     : super(
         from: null,
         argument: null,
@@ -49,13 +49,13 @@ String _$fetchAllEpicsAndTasksHash() =>
     r'9f1ae6d89fd82c06d1544e6156b0f78ba83009f7';
 
 @ProviderFor(watchAppsList)
-const watchAppsListProvider = WatchAppsListProvider._();
+final watchAppsListProvider = WatchAppsListProvider._();
 
 final class WatchAppsListProvider
     extends
         $FunctionalProvider<AsyncValue<List<App>>, List<App>, Stream<List<App>>>
     with $FutureModifier<List<App>>, $StreamProvider<List<App>> {
-  const WatchAppsListProvider._()
+  WatchAppsListProvider._()
     : super(
         from: null,
         argument: null,
@@ -83,12 +83,12 @@ final class WatchAppsListProvider
 String _$watchAppsListHash() => r'87b0024c5992f4c2502cd011093b6e05c53d871b';
 
 @ProviderFor(watchAppById)
-const watchAppByIdProvider = WatchAppByIdFamily._();
+final watchAppByIdProvider = WatchAppByIdFamily._();
 
 final class WatchAppByIdProvider
     extends $FunctionalProvider<AsyncValue<App?>, App?, Stream<App?>>
     with $FutureModifier<App?>, $StreamProvider<App?> {
-  const WatchAppByIdProvider._({
+  WatchAppByIdProvider._({
     required WatchAppByIdFamily super.from,
     required int super.argument,
   }) : super(
@@ -135,7 +135,7 @@ String _$watchAppByIdHash() => r'0bb01b0976509e2d6b5e549523fd80bda5db3de9';
 
 final class WatchAppByIdFamily extends $Family
     with $FunctionalFamilyOverride<Stream<App?>, int> {
-  const WatchAppByIdFamily._()
+  WatchAppByIdFamily._()
     : super(
         retry: null,
         name: r'watchAppByIdProvider',
@@ -152,12 +152,12 @@ final class WatchAppByIdFamily extends $Family
 }
 
 @ProviderFor(watchTotalTasksCount)
-const watchTotalTasksCountProvider = WatchTotalTasksCountProvider._();
+final watchTotalTasksCountProvider = WatchTotalTasksCountProvider._();
 
 final class WatchTotalTasksCountProvider
     extends $FunctionalProvider<AsyncValue<int>, int, Stream<int>>
     with $FutureModifier<int>, $StreamProvider<int> {
-  const WatchTotalTasksCountProvider._()
+  WatchTotalTasksCountProvider._()
     : super(
         from: null,
         argument: null,
@@ -186,7 +186,7 @@ String _$watchTotalTasksCountHash() =>
     r'd67fbb7dedd7d558286b762e853128b950f337b0';
 
 @ProviderFor(watchTasksForAppAndEpic)
-const watchTasksForAppAndEpicProvider = WatchTasksForAppAndEpicFamily._();
+final watchTasksForAppAndEpicProvider = WatchTasksForAppAndEpicFamily._();
 
 final class WatchTasksForAppAndEpicProvider
     extends
@@ -196,7 +196,7 @@ final class WatchTasksForAppAndEpicProvider
           Stream<List<Task>>
         >
     with $FutureModifier<List<Task>>, $StreamProvider<List<Task>> {
-  const WatchTasksForAppAndEpicProvider._({
+  WatchTasksForAppAndEpicProvider._({
     required WatchTasksForAppAndEpicFamily super.from,
     required ({int appId, String epicId}) super.argument,
   }) : super(
@@ -253,7 +253,7 @@ final class WatchTasksForAppAndEpicFamily extends $Family
           Stream<List<Task>>,
           ({int appId, String epicId})
         > {
-  const WatchTasksForAppAndEpicFamily._()
+  WatchTasksForAppAndEpicFamily._()
     : super(
         retry: null,
         name: r'watchTasksForAppAndEpicProvider',
@@ -275,12 +275,12 @@ final class WatchTasksForAppAndEpicFamily extends $Family
 }
 
 @ProviderFor(watchCompletedTasksCount)
-const watchCompletedTasksCountProvider = WatchCompletedTasksCountFamily._();
+final watchCompletedTasksCountProvider = WatchCompletedTasksCountFamily._();
 
 final class WatchCompletedTasksCountProvider
     extends $FunctionalProvider<AsyncValue<int>, int, Stream<int>>
     with $FutureModifier<int>, $StreamProvider<int> {
-  const WatchCompletedTasksCountProvider._({
+  WatchCompletedTasksCountProvider._({
     required WatchCompletedTasksCountFamily super.from,
     required ({int appId, String? epicId}) super.argument,
   }) : super(
@@ -333,7 +333,7 @@ String _$watchCompletedTasksCountHash() =>
 
 final class WatchCompletedTasksCountFamily extends $Family
     with $FunctionalFamilyOverride<Stream<int>, ({int appId, String? epicId})> {
-  const WatchCompletedTasksCountFamily._()
+  WatchCompletedTasksCountFamily._()
     : super(
         retry: null,
         name: r'watchCompletedTasksCountProvider',

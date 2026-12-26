@@ -10,7 +10,7 @@ part of 'firebase_analytics_client.dart';
 // ignore_for_file: type=lint, type=warning
 
 @ProviderFor(firebaseAnalyticsClient)
-const firebaseAnalyticsClientProvider = FirebaseAnalyticsClientProvider._();
+final firebaseAnalyticsClientProvider = FirebaseAnalyticsClientProvider._();
 
 final class FirebaseAnalyticsClientProvider
     extends
@@ -20,7 +20,7 @@ final class FirebaseAnalyticsClientProvider
           FirebaseAnalyticsClient
         >
     with $Provider<FirebaseAnalyticsClient> {
-  const FirebaseAnalyticsClientProvider._()
+  FirebaseAnalyticsClientProvider._()
     : super(
         from: null,
         argument: null,

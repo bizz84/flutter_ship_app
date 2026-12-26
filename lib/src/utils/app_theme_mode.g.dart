@@ -11,13 +11,13 @@ part of 'app_theme_mode.dart';
 /// A notifier used to read and write the themeMode to SharedPreferences
 
 @ProviderFor(AppThemeModeNotifier)
-const appThemeModeProvider = AppThemeModeNotifierProvider._();
+final appThemeModeProvider = AppThemeModeNotifierProvider._();
 
 /// A notifier used to read and write the themeMode to SharedPreferences
 final class AppThemeModeNotifierProvider
     extends $NotifierProvider<AppThemeModeNotifier, ThemeMode> {
   /// A notifier used to read and write the themeMode to SharedPreferences
-  const AppThemeModeNotifierProvider._()
+  AppThemeModeNotifierProvider._()
     : super(
         from: null,
         argument: null,
@@ -53,8 +53,7 @@ abstract class _$AppThemeModeNotifier extends $Notifier<ThemeMode> {
   ThemeMode build();
   @$mustCallSuper
   @override
-  void runBuild() {
-    final created = build();
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<ThemeMode, ThemeMode>;
     final element =
         ref.element
@@ -64,6 +63,6 @@ abstract class _$AppThemeModeNotifier extends $Notifier<ThemeMode> {
               Object?,
               Object?
             >;
-    element.handleValue(ref, created);
+    return element.handleCreate(ref, build);
   }
 }

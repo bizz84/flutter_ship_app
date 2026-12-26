@@ -12,7 +12,7 @@ part of 'app_startup.dart';
 /// For more info, read: https://codewithandrea.com/articles/robust-app-initialization-riverpod/
 
 @ProviderFor(AppStartupNotifier)
-const appStartupProvider = AppStartupNotifierProvider._();
+final appStartupProvider = AppStartupNotifierProvider._();
 
 /// App startup provider and widget (below)
 /// For more info, read: https://codewithandrea.com/articles/robust-app-initialization-riverpod/
@@ -20,7 +20,7 @@ final class AppStartupNotifierProvider
     extends $AsyncNotifierProvider<AppStartupNotifier, bool> {
   /// App startup provider and widget (below)
   /// For more info, read: https://codewithandrea.com/articles/robust-app-initialization-riverpod/
-  const AppStartupNotifierProvider._()
+  AppStartupNotifierProvider._()
     : super(
         from: null,
         argument: null,
@@ -49,8 +49,7 @@ abstract class _$AppStartupNotifier extends $AsyncNotifier<bool> {
   FutureOr<bool> build();
   @$mustCallSuper
   @override
-  void runBuild() {
-    final created = build();
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<AsyncValue<bool>, bool>;
     final element =
         ref.element
@@ -60,6 +59,6 @@ abstract class _$AppStartupNotifier extends $AsyncNotifier<bool> {
               Object?,
               Object?
             >;
-    element.handleValue(ref, created);
+    return element.handleCreate(ref, build);
   }
 }

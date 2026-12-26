@@ -10,7 +10,7 @@ part of 'firebase_remote_config_provider.dart';
 // ignore_for_file: type=lint, type=warning
 
 @ProviderFor(firebaseRemoteConfig)
-const firebaseRemoteConfigProvider = FirebaseRemoteConfigProvider._();
+final firebaseRemoteConfigProvider = FirebaseRemoteConfigProvider._();
 
 final class FirebaseRemoteConfigProvider
     extends
@@ -22,7 +22,7 @@ final class FirebaseRemoteConfigProvider
     with
         $FutureModifier<FirebaseRemoteConfig>,
         $FutureProvider<FirebaseRemoteConfig> {
-  const FirebaseRemoteConfigProvider._()
+  FirebaseRemoteConfigProvider._()
     : super(
         from: null,
         argument: null,

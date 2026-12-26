@@ -10,16 +10,15 @@ dependencies:
   flutter:
     sdk: flutter
   # Drift and friends
-  drift: 2.29.0
-  drift_dev: 2.29.0
+  drift: 2.36.0
+  drift_dev: 2.36.0
   path_provider: 2.1.5
   path: ^1.9.1
-  sqlite3_flutter_libs: 0.5.40
-  sqlite3: 2.9.4
+  sqlite3: 3.9.4
   # Other packages
   flex_color_scheme: 8.3.1
-  flutter_riverpod: 3.0.3
-  riverpod_annotation: 3.0.3
+  flutter_riverpod: 3.5.0
+  riverpod_annotation: 4.0.8
   shared_preferences: 2.5.3
   auto_size_text: 3.0.0
   package_info_plus: 9.0.0
@@ -27,10 +26,9 @@ dependencies:
   force_update_helper: 0.3.0 
   in_app_review: 2.0.11
   dio: 5.9.0
-  sentry_flutter: 9.8.0
-  sentry_dio: 9.8.0
+  sentry_flutter: 10.10.0
+  sentry_dio: 10.10.0
   feedback: 3.2.0
-  feedback_sentry: 3.2.0
   mixpanel_flutter: 2.4.4
   firebase_core: 4.2.1
   firebase_analytics: 12.0.4
@@ -40,10 +38,9 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: 6.0.0
-  build_runner: 2.7.1
-  riverpod_generator: 3.0.3
-  custom_lint: 0.8.0
-  riverpod_lint: 3.0.3
+  build_runner: 2.17.2
+  riverpod_generator: 4.0.10
+  riverpod_lint: 3.2.0
   flutter_launcher_icons: 0.14.4
   flutter_native_splash: ^2.4.7
   flutter_flavorizr: 2.4.1
