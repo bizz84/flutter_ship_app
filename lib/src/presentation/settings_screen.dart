@@ -1,4 +1,5 @@
-import 'package:feedback_sentry/feedback_sentry.dart';
+import 'package:feedback/feedback.dart';
+import 'package:flutter_ship_app/src/monitoring/sentry_feedback.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';

@@ -1,5 +1,5 @@
 import 'package:firebase_core/firebase_core.dart';
-import 'package:feedback_sentry/feedback_sentry.dart';
+import 'package:feedback/feedback.dart';
 import 'package:dio/dio.dart';
 import 'dart:async';
 import 'package:flutter/foundation.dart';

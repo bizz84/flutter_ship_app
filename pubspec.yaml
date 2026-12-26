@@ -26,10 +26,9 @@ dependencies:
   force_update_helper: 0.3.0 
   in_app_review: 2.0.11
   dio: 5.9.0
-  sentry_flutter: 9.8.0
-  sentry_dio: 9.8.0
+  sentry_flutter: 10.10.0
+  sentry_dio: 10.10.0
   feedback: 3.2.0
-  feedback_sentry: 3.2.0
   mixpanel_flutter: 2.4.4
   firebase_core: 4.2.1
   firebase_analytics: 12.0.4
